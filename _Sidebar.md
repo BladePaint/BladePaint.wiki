@@ -1,6 +1,6 @@
 * [Home](https://github.com/BladePaint/BladePaint/wiki/)
 * [Getting Started](https://github.com/BladePaint/BladePaint/wiki/getting-started)
-  * [Editing `document.svg`](https://github.com/BladePaint/BladePaint/wiki/editing-design.svg)
+  * [Editing `document.svg`](https://github.com/BladePaint/BladePaint/wiki/editing-document.svg)
 
 
 
