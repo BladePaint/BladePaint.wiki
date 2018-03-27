@@ -1,4 +1,4 @@
-* [Home](https://github.com/BladePaint/BladePaint/wiki/home)
+* [Home](https://github.com/BladePaint/BladePaint/wiki/)
 * [Getting Started](https://github.com/BladePaint/BladePaint/wiki/getting-started)
 
 
