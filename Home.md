@@ -1,3 +1,3 @@
 Welcome to the BladePaint wiki!
 
-![](sculling-oar.svg?sanitize=true)
+![oar](https://raw.githubusercontent.com/wiki/BladePaint/BladePaint/sculling-oar.svg?sanitize=true)
