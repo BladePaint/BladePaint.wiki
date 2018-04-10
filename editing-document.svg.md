@@ -9,7 +9,8 @@ Tricks to editing with a text editor
 ### Document Header
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" overflow="visible" preserveAspectRatio="xMinYMid meet" viewBox="0 0 1 1">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" 
+  overflow="visible" preserveAspectRatio="xMinYMid meet" viewBox="0 0 1 1">
 ```
 
 When editing the file it maybe necessary to change the `viewbox` attribute to a different value to preview changes. The format is as follows
