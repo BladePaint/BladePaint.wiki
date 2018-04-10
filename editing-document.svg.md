@@ -15,7 +15,7 @@ Tricks to editing with a text editor
 
 When editing the file it maybe necessary to change the `viewbox` attribute to a different value to preview changes. The format is as follows
 ```svg
-viewBox="${min-x} ${min-y} ${width} ${height}"
+viewBox="<min-x> <min-y> <width> <height>}"
 ```
 
 Additionally, the `preserveAspectRatio` should be set based on the type of geometry in the design
